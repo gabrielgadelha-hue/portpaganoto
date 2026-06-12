@@ -1,0 +1,251 @@
+/* ====================== RESET E CONFIGURAÇÕES GERAIS ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ====================== HEADER ====================== */
+.topo {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.logo-area img {
+    height: 70px;
+    border-radius: 8px;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    font-weight: 500;
+    transition: all 0.3s;
+    position: relative;
+}
+
+nav a:hover {
+    color: #bae6fd;
+    transform: translateY(-2px);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #bae6fd;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ====================== MAIN ====================== */
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+/* Seção Hero - Texto + Imagem */
+.main-texto {
+    text-align: center;
+    padding: 4rem 0 3rem;
+}
+
+.main-texto h1 {
+    font-size: 2.8rem;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.linha {
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(to right, #3b82f6, #60a5fa);
+    margin: 20px auto;
+    border-radius: 2px;
+}
+
+.main-texto p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    color: #555;
+}
+
+.botao {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+.botao:hover {
+    background: #1e40af;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* Seção de Apresentação com Imagem */
+.main-imagem {
+    margin: 4rem 0;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.apresentacao img {
+    width: 45%;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.apresentacao h2 {
+    font-size: 2.2rem;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.apresentacao p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* Seção Sobre o Colégio */
+.conteudo {
+    margin: 5rem 0;
+    background: white;
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.texto {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.texto h2 {
+    font-size: 2.3rem;
+    color: #1e3a8a;
+    margin-bottom: 1.5rem;
+}
+
+.texto p {
+    font-size: 1.15rem;
+    color: #444;
+    margin-bottom: 2rem;
+}
+
+.texto img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ====================== RESPONSIVO ====================== */
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .apresentacao img {
+        width: 100%;
+    }
+    
+    .main-texto h1 {
+        font-size: 2.2rem;
+    }
+}
+.calendario-2026{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.calendario001{
+    width: 900px;
+    margin-top: 90px;
+}
+.calendario002{
+    width: 900px;
+}
+.calendario003{
+    width: 900px;
+    margin-bottom: 90px;
+}
+.botao-contato {
+    display: inline-block;
+    background-color: #2c7a7b;
+    color: white;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(44, 122, 123, 0.3);
+}
+
+.botao-contato:hover {
+    background-color: #234f50;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(44, 122, 123, 0.4);
+}
